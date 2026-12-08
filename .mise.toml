@@ -4,7 +4,7 @@
 # per-machine and per-install-date, which diverges local from CI. renovate.json
 # keeps this pin out of automerge so every move is reviewed.
 rust = { version = "1.99.1", components = "clippy,rustfmt" }
-lefthook = "2.2.2"
+lefthook = "2.3.2"
 dprint = "0.64.3"
 rumdl = "0.3.4"
 "cargo:cocogitto" = "7"
