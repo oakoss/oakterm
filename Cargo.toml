@@ -34,7 +34,7 @@ wgpu = "30.0.2"
 winit = "0.30.13"
 
 # Status bar clock (local wall time)
-chrono = { version = "0.4.45", default-features = false, features = ["clock"] }
+chrono = { version = "0.4.46", default-features = false, features = ["clock"] }
 
 # Accessibility
 accesskit = "0.25.2"
@@ -47,24 +47,24 @@ strsim = "0.11.1"
 
 # Async runtime
 bytes = "1.12.2"
-tokio = { version = "1.54.1", features = ["full"] }
+tokio = { version = "1.55.1", features = ["full"] }
 tokio-util = { version = "0.7.20", features = ["codec"] }
 
 # Structured logging
-tracing = "0.1.44"
-tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
 
 # Wire protocol
 prost = "0.14.6"
 
 # Serialization
 postcard = { version = "1.2.0", default-features = false, features = ["alloc"] }
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 
 # Scroll buffer archive
 ring = "0.17.14"
-zstd = "0.14.5"
+zstd = "0.14.6"
 
 # Atlas cache
 lru = "0.19.2"
@@ -74,7 +74,7 @@ memmap2 = "0.9.12"
 bytemuck = { version = "1.25.2", features = ["derive"] }
 etagere = "0.3.1"
 fontdb = "0.24.0"
-swash = "0.2.10"
+swash = "0.2.11"
 ttf-parser = "0.25.1"
 
 # Config hot-reload
@@ -86,8 +86,8 @@ criterion = "0.8.2"
 pollster = "1.0.3"
 
 # PTY
-libc = "0.2.191"
-rustix = { version = "1.1.6", features = [
+libc = "0.2.192"
+rustix = { version = "1.1.7", features = [
   "pty",
   "termios",
   "process",
@@ -106,8 +106,8 @@ unicode-width = "0.2.3"
 vte = { version = "0.15.0", features = ["ansi"] }
 
 # Build metadata
-vergen = { version = "10.1.0", features = ["build", "cargo"] }
-vergen-gitcl = { version = "10.1.0", features = ["build", "cargo"] }
+vergen = { version = "10.2.1", features = ["build", "cargo"] }
+vergen-gitcl = { version = "10.2.1", features = ["build", "cargo"] }
 
 [workspace.lints.rust]
 unsafe_code = "deny"
